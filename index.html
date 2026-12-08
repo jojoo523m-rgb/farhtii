@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>فرحتنا</title>
+<meta name="claude:search" content="موقع في ولاية أم البواقي الجزائرية لتنظيم الأعراس وحفلات التخرج. يبدأ بتسجيل الدخول بالبريد، ثم تعرض الواجهة العروض فقط (قاعات، طباخون، مصورون، فساتين، بذلات، حلويات) مع قائمة جانبية للفئات والتقييمات واللغة (عربي، فرنسي، إنجليزي) وسلة مناسبة وإرسال الطلب عبر واتساب.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f5fb;--surf:#fff;--ink:#1d1a2f;--mute:#6b6880;--line:#e4e0ef;--pri:#4b2e83;--pri-t:#fff;--gold:#c8962b;--soft:#efe9fa;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14111f;--surf:#1e1a2e;--ink:#f1eefa;--mute:#a49fbb;--line:#332d4a;--pri:#b79cf2;--pri-t:#1d1a2f;--gold:#e3b04b;--soft:#2a2342;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14111f;--surf:#1e1a2e;--ink:#f1eefa;--mute:#a49fbb;--line:#332d4a;--pri:#b79cf2;--pri-t:#1d1a2f;--gold:#e3b04b;--soft:#2a2342;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Cairo,Tahoma,sans-serif;line-height:1.7}
+.w{max-width:1000px;margin:auto;padding:0 16px}
+.logo{font-weight:800;font-size:1.15rem;color:var(--pri)}
+.top{display:flex;direction:rtl;align-items:center;gap:12px;padding-top:14px;padding-bottom:6px}
+#mb{width:44px;height:44px;border-radius:12px;border:1.5px solid var(--line);background:var(--surf);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;cursor:pointer}
+#mb i{display:block;width:20px;height:2.5px;border-radius:2px;background:var(--ink)}
+button:focus-visible,select:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:12px 0 16px}
+.ev{display:flex;gap:8px;flex-wrap:wrap}
+.ev button{font:inherit;font-weight:600;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--surf);color:var(--ink);cursor:pointer}
+.ev button.on{background:var(--pri);color:var(--pri-t);border-color:var(--pri)}
+select{font:inherit;padding:8px 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--surf);color:var(--ink)}
+.layout{display:grid;gap:20px;grid-template-columns:1fr;padding-bottom:60px}
+@media(min-width:820px){.layout{grid-template-columns:1fr 310px;align-items:start}}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:4px}
+.card .em{font-size:1.8rem}
+.card h3{margin:0;font-size:1.05rem}
+.meta{color:var(--mute);font-size:.88rem}
+.star{color:var(--gold);font-weight:800}
+.price{font-weight:800;color:var(--pri);margin-top:6px}
+.card button{margin-top:auto;font:inherit;font-weight:600;padding:9px;border-radius:10px;border:1.5px solid var(--pri);background:transparent;color:var(--pri);cursor:pointer}
+.card button.in{background:var(--pri);color:var(--pri-t)}
+.rl{display:flex;flex-direction:column;gap:8px}
+.rr{display:flex;align-items:center;gap:12px;background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.rr .em{font-size:1.5rem}.rr div{flex:1}.rr b{display:block}
+.cart{background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:16px}
+@media(min-width:820px){.cart{position:sticky;top:12px}}
+.cart h2{margin:0 0 8px;font-size:1.15rem}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 0;border-bottom:1px dashed var(--line);font-size:.93rem}
+.row b{white-space:nowrap}
+.x{background:none;border:0;color:var(--mute);cursor:pointer;font:inherit}
+label.g{display:flex;justify-content:space-between;align-items:center;margin:10px 0}
+input[type=number]{width:90px;font:inherit;padding:6px;border-radius:8px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+.tot{font-size:1.3rem;font-weight:800;margin:10px 0}
+.go{display:block;text-align:center;text-decoration:none;font-weight:800;padding:12px;border-radius:12px;background:var(--pri);color:var(--pri-t)}
+.go[aria-disabled=true]{opacity:.45;pointer-events:none}
+.empty{color:var(--mute);font-size:.92rem}
+.gate{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px 16px}
+.gbox{background:var(--surf);border:1px solid var(--line);border-radius:18px;padding:28px 22px;width:100%;max-width:400px}
+.gbox h2{margin:6px 0 4px;font-size:1.5rem}
+.gbox input{width:100%;font:inherit;padding:12px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);margin:14px 0 6px}
+.gbox button{width:100%;font:inherit;font-weight:800;padding:12px;border-radius:12px;border:0;background:var(--pri);color:var(--pri-t);cursor:pointer;margin-top:8px}
+.err{color:#c0392b;font-size:.88rem;min-height:1.4em}
+.bd{position:fixed;inset:0;background:rgba(10,8,20,.5);z-index:20}
+.dr{position:fixed;top:0;bottom:0;right:0;width:min(300px,85vw);background:var(--surf);z-index:30;padding:calc(16px + env(safe-area-inset-top,0px)) 14px calc(16px + env(safe-area-inset-bottom,0px));overflow-y:auto;transform:translateX(105%);visibility:hidden;transition:transform .25s,visibility .25s;box-shadow:-8px 0 30px rgba(0,0,0,.2)}
+.dr.open{transform:none;visibility:visible}
+.mi{display:flex;align-items:center;gap:10px;width:100%;font:inherit;font-weight:600;text-align:start;padding:12px 14px;border-radius:12px;border:0;background:none;color:var(--ink);cursor:pointer}
+.mi.on{background:var(--pri);color:var(--pri-t)}
+.dr hr{border:0;border-top:1px solid var(--line);margin:10px 0}
+.lg{display:flex;gap:6px;flex-wrap:wrap;padding:4px 14px}
+.lg button{font:inherit;padding:6px 12px;border-radius:8px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.lg button.on{background:var(--gold);color:#1d1a2f;border-color:var(--gold);font-weight:600}
+.me{padding:4px 14px;color:var(--mute);font-size:.85rem;direction:ltr;overflow-wrap:anywhere}
+.home{position:relative;min-height:calc(100vh - 110px);display:flex;align-items:center;justify-content:center;padding:20px 0 40px}
+.wm{position:absolute;inset:0;margin:auto;width:min(440px,85%);aspect-ratio:1;height:auto;opacity:.13;pointer-events:none;color:var(--pri)}
+.tiles{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:14px;width:100%;max-width:420px}
+.tile{aspect-ratio:1;border-radius:22px;border:1.5px solid var(--line);background:color-mix(in srgb,var(--surf) 88%,transparent);font:inherit;font-weight:800;font-size:1.05rem;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:var(--ink);cursor:pointer;padding:8px;text-align:center}
+.tile span{font-size:2.6rem;line-height:1}
+.lb{font:inherit;font-weight:800;font-size:1.15rem;background:none;border:0;color:var(--pri);cursor:pointer;padding:0}
+.card{position:relative}
+.card .hr{position:absolute;top:8px;inset-inline-end:8px;margin:0;padding:4px;border:0;background:none;font-size:1.3rem;line-height:1}
+.q{font:inherit;padding:8px 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--surf);color:var(--ink);flex:1;min-width:140px}
+.md{position:fixed;inset:0;z-index:40;background:rgba(10,8,20,.55);display:flex;align-items:flex-end;justify-content:center}
+.mbx{background:var(--surf);width:100%;max-width:480px;max-height:90vh;overflow-y:auto;border-radius:20px 20px 0 0;padding:18px 18px calc(18px + env(safe-area-inset-bottom,0px))}
+@media(min-width:600px){.md{align-items:center}.mbx{border-radius:20px}}
+.mbx h2{margin:10px 0 2px}
+.gal{display:grid;grid-template-columns:2fr 1fr 1fr;gap:6px}
+.gal div{height:96px;background:var(--soft);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:2.2rem}
+.rv{display:grid;gap:6px;margin:10px 0;color:var(--mute);font-size:.92rem}
+.rv div{background:var(--bg);border-radius:10px;padding:8px 12px}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.ab{flex:1;min-width:110px;text-align:center;font:inherit;font-weight:600;padding:10px;border-radius:10px;border:1.5px solid var(--pri);background:transparent;color:var(--pri);cursor:pointer;text-decoration:none}
+.ab.p{background:var(--pri);color:var(--pri-t)}
+.logo,.lb{font-family:'Aref Ruqaa',Cairo,serif;font-size:1.6rem;font-weight:700;line-height:1.3}
+.tile{position:relative;overflow:hidden;justify-content:flex-end;padding:0;border:0;color:#fff;gap:0;animation:up .5s both}
+.tile:nth-child(2){animation-delay:.08s}.tile:nth-child(3){animation-delay:.16s}.tile:nth-child(4){animation-delay:.24s}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+.t-wedding{background:linear-gradient(160deg,#5b2a6b,#c4577f)}
+.t-birthday{background:linear-gradient(160deg,#e4572e,#f3a712)}
+.t-grad{background:linear-gradient(160deg,#17306b,#4a7bc8)}
+.t-suit{background:linear-gradient(160deg,#27575c,#5aa9a3)}
+.t-chef{background:linear-gradient(160deg,#8a2a1b,#e07a3f)}
+.t-photo{background:linear-gradient(160deg,#2b2d42,#8d6a9f)}
+.t-sd{background:linear-gradient(160deg,#a53860,#ef8ca0)}
+.t-dj{background:linear-gradient(160deg,#12123a,#6a2bd9)}
+.tile:nth-child(7){animation-delay:.48s}
+.tile:nth-child(5){animation-delay:.32s}.tile:nth-child(6){animation-delay:.4s}
+.tile .ti{position:absolute;inset:0;width:100%;height:100%}
+.tile .tl{position:relative;width:100%;padding:14px 8px 10px;background:linear-gradient(transparent,rgba(0,0,0,.6));font-size:1.05rem}
+.lb{display:flex;align-items:center;gap:8px}
+.lm{width:36px;height:36px;flex:none}
+.lm.big{width:92px;height:92px}
+.gl{display:flex;flex-direction:column;align-items:center;gap:4px;margin-bottom:8px;text-align:center}
+.bk{margin-right:auto;direction:ltr;font:inherit;font-weight:600;display:flex;align-items:center;gap:6px;padding:8px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--surf);color:var(--ink);cursor:pointer}
+.rg{color:var(--mute);font-size:.82rem}
+.cats{display:flex;gap:6px;overflow-x:auto;padding:0 0 14px;margin-top:-6px}
+.cats button{flex:none;font:inherit;white-space:nowrap;padding:7px 14px;border-radius:10px;border:0;background:var(--soft);color:var(--ink);cursor:pointer}
+.cats button.on{background:var(--gold);color:#1d1a2f;font-weight:600}
+.pj{grid-column:1/-1;font:inherit;font-weight:800;padding:14px;border-radius:16px;border:1.5px dashed var(--pri);background:color-mix(in srgb,var(--surf) 88%,transparent);color:var(--pri);cursor:pointer}
+.cv{display:flex;align-items:center;justify-content:center;font-size:2.4rem;color:#fff;overflow:hidden}
+.cv img{width:100%;height:100%;object-fit:cover}
+.card .cv{margin:-16px -16px 8px;height:110px;border-radius:14px 14px 0 0}
+.ct{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:.88rem;max-height:170px;overflow-y:auto;margin:8px 0}
+.ct p{margin:6px 0}
+.ck{display:flex;gap:6px;align-items:flex-start;margin:6px 0 10px;font-size:.92rem}
+.gbox .sw{background:none;color:var(--pri);font-weight:600;margin-top:4px}
+.hp{position:fixed;left:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));width:46px;height:46px;border-radius:50%;border:0;background:var(--pri);color:var(--pri-t);font:inherit;font-weight:800;font-size:1.4rem;cursor:pointer;z-index:15;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.fq{border-bottom:1px solid var(--line);padding:8px 0}
+.fq summary{cursor:pointer;font-weight:600}
+.fq p{margin:6px 0;color:var(--mute);font-size:.92rem}
+.cm h3{margin:12px 0 6px;font-size:1rem}
+.rv b{color:var(--gold)}
+.cf{display:grid;gap:8px}
+.cf select,.cf textarea{font:inherit;padding:8px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+.cf textarea{resize:vertical}
+@media(prefers-reduced-motion:reduce){.dr{transition:none}.tile{animation:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a4fd0"/><stop offset="1" stop-color="#e0668f"/></linearGradient></defs><symbol id="lg" viewBox="0 0 120 120"><path d="M60 106C20 76 8 52 8 37 8 21 21 10 36 10c10 0 19 5 24 14 5-9 14-14 24-14 15 0 28 11 28 27 0 15-12 39-52 69z" fill="url(#gg)"/><g fill="none" stroke="#f6dc9b" stroke-width="5"><circle cx="49" cy="50" r="15"/><circle cx="71" cy="50" r="15"/></g><path d="M100 4l2.6 6.4L109 13l-6.4 2.6L100 22l-2.6-6.4L91 13l6.4-2.6z" fill="#f6dc9b"/></symbol></svg>
+<section class="gate" id="gate">
+<form class="gbox" id="lf" novalidate>
+<div class="gl"><svg class="lm big" viewBox="0 0 120 120" aria-hidden="true"><use href="#lg"/></svg><div class="logo" data-i="brand"></div></div>
+<h2 data-i="hi"></h2>
+<div class="meta" data-i="gd"></div>
+<input type="text" id="nm" data-p="nm" autocomplete="name" hidden>
+<input type="email" id="em" data-p="ph" autocomplete="email" dir="ltr">
+<input type="password" id="pw" data-p="pw" autocomplete="current-password" dir="ltr" style="margin-top:0">
+<input type="password" id="pw2" data-p="pw2" autocomplete="new-password" dir="ltr" style="margin-top:0" hidden>
+<div class="err" id="err" role="alert"></div>
+<button type="submit" data-i="btn"></button>
+<button type="button" id="sw" class="sw" data-i="swup"></button>
+<button type="button" id="fg" class="sw" data-i="fgt"></button>
+</form>
+</section>
+<div id="app" hidden>
+<header class="w top"><button id="mb" type="button" aria-label="menu" aria-expanded="false"><i></i><i></i><i></i></button><button type="button" class="lb" id="hb"><svg class="lm" viewBox="0 0 120 120" aria-hidden="true"><use href="#lg"/></svg><span data-i="brand"></span></button><span class="rg" data-i="reg"></span><button type="button" class="bk" id="bk" hidden><span aria-hidden="true">←</span><span data-i="back"></span></button></header>
+<main class="w">
+<section class="home" id="home"><svg class="wm" viewBox="0 0 120 120" aria-hidden="true"><use href="#lg"/></svg><div class="tiles" id="tiles"></div></section>
+<div class="bar" id="bar"><div class="ev" id="ev" role="group"></div><input type="search" id="q" class="q" data-p="sr"><select id="wil" aria-label="wilaya"></select></div>
+<div class="cats" id="cats" role="group"></div>
+<div class="layout" id="lay">
+<section id="main"></section>
+<aside class="cart">
+<h2 data-i="cart"></h2>
+<div id="items"></div>
+<label class="g"><span data-i="guests"></span><input type="number" id="guests" min="10" max="1000" value="150"></label>
+<div class="tot" id="tot"></div>
+<a class="go" id="go" aria-disabled="true" href="#" target="_blank" rel="noopener" data-i="send"></a>
+</aside>
+</div>
+</main>
+</div>
+<div class="bd" id="bd" hidden></div>
+<div class="md" id="md" hidden role="dialog" aria-modal="true"><div class="mbx" id="mbx"></div></div>
+<nav class="dr" id="dr" aria-label="menu"></nav>
+<button type="button" class="hp" id="hp">?</button>
+<script>
+var L={
+ar:{brand:"فرحتنا",hi:"مرحباً بك",gd:"أدخل بريدك الإلكتروني للدخول وحجز مناسبتك.",ph:"example@email.com",btn:"دخول",bad:"أدخل بريداً صحيحاً مثل name@email.com",out:"خروج",rat:"التقييمات",lang:"اللغة",all:"كل العروض",cart:"سلة مناسبتي",guests:"عدد المدعوين",tot:"المجموع",send:"أرسل الطلب عبر واتساب",none:"لا توجد عروض بهذه الشروط.",empty:"السلة فارغة.",pp:"/ شخص",wil:"كل الولايات",da:"د.ج",add:"أضف إلى مناسبتي",in:"أُضيف",del:"حذف",rv:"تقييم",msg:"السلام عليكم، أريد حجز",
+e_wedding:"عرس",e_birthday:"عيد ميلاد",e_grad:"حفل تخرج",c_hall:"القاعات",c_chef:"الطباخون",c_photo:"المصورون",c_dress:"فساتين العرس",c_suit:"البذلات",c_cap:"قبعات التخرج",c_sweet:"الحلويات",c_drink:"المرطبات"},
+fr:{brand:"Farhatna",hi:"Bienvenue",gd:"Entrez votre e-mail pour accéder aux offres.",ph:"exemple@email.com",btn:"Entrer",bad:"Entrez un e-mail valide, ex. nom@email.com",out:"Déconnexion",rat:"Avis",lang:"Langue",all:"Toutes les offres",cart:"Mon événement",guests:"Invités",tot:"Total",send:"Envoyer par WhatsApp",none:"Aucune offre trouvée.",empty:"Panier vide.",pp:"/ pers.",wil:"Toutes les wilayas",da:"DA",add:"Ajouter",in:"Ajouté",del:"Retirer",rv:"avis",msg:"Bonjour, je souhaite réserver",
+e_wedding:"Mariage",e_birthday:"Anniversaire",e_grad:"Remise de diplômes",c_hall:"Salles",c_chef:"Traiteurs",c_photo:"Photographes",c_dress:"Robes de mariée",c_suit:"Costumes",c_cap:"Toques de diplôme",c_sweet:"Pâtisseries",c_drink:"Boissons"},
+en:{brand:"Farhatna",hi:"Welcome",gd:"Enter your email to see the offers.",ph:"example@email.com",btn:"Enter",bad:"Enter a valid email like name@email.com",out:"Log out",rat:"Ratings",lang:"Language",all:"All offers",cart:"My event",guests:"Guests",tot:"Total",send:"Send via WhatsApp",none:"No offers match.",empty:"Cart is empty.",pp:"/ guest",wil:"All wilayas",da:"DZD",add:"Add to my event",in:"Added",del:"Remove",rv:"reviews",msg:"Hello, I would like to book",
+e_wedding:"Wedding",e_birthday:"Birthday",e_grad:"Graduation",c_hall:"Halls",c_chef:"Chefs",c_photo:"Photographers",c_dress:"Wedding dresses",c_suit:"Suits",c_cap:"Graduation caps",c_sweet:"Sweets",c_drink:"Drinks"}};
+L.ar.t_suit="كراء بذلات";L.fr.t_suit="Location de costumes";L.en.t_suit="Suit rental";L.ar.home="الرئيسية";L.fr.home="Accueil";L.en.home="Home";
+function A(k,a,f,e){L.ar[k]=a;L.fr[k]=f;L.en[k]=e}
+A("sr","ابحث بالاسم أو الولاية","Rechercher","Search");
+A("fav","المفضلة","Favoris","Favorites");
+A("map","📍 الخريطة","📍 Carte","📍 Map");
+A("close","إغلاق","Fermer","Close");
+A("demo","الصور والآراء تجريبية.","Photos et avis fictifs.","Photos and reviews are samples.");
+A("r1","خدمة ممتازة والتزام بالموعد.","Service excellent et ponctuel.","Excellent service, right on time.");
+A("r2","سعر مناسب وأنصح به.","Bon prix, je recommande.","Fair price, recommended.");
+A("d_hall","قاعة واسعة مكيّفة مع موقف سيارات واستقبال.","Grande salle climatisée avec parking et accueil.","Spacious air-conditioned hall with parking and reception.");
+A("d_chef","طبخ تقليدي وعصري مع فريق خدمة كامل.","Cuisine traditionnelle et moderne avec équipe de service.","Traditional and modern cooking with a full serving team.");
+A("d_photo","تصوير صور وفيديو بجودة عالية مع ألبوم.","Photo et vidéo haute qualité, album livré.","High-quality photo and video, album delivered.");
+A("d_dress","فساتين وقفاطين بمقاسات متعددة مع تعديل مجاني.","Robes et caftans en plusieurs tailles, retouches gratuites.","Dresses and caftans in many sizes, free alterations.");
+A("d_suit","بذلات بمقاسات متعددة مع الحذاء والربطة.","Costumes en plusieurs tailles avec chaussures et cravate.","Suits in many sizes with shoes and tie.");
+A("d_cap","قبعات وعباءات تخرج بألوان الجامعات.","Toques et toges aux couleurs des universités.","Graduation caps and gowns in university colors.");
+A("d_sweet","حلويات شرقية وغربية وكعك مخصص للمناسبات.","Pâtisseries orientales et gâteaux sur mesure.","Oriental and western sweets, custom cakes.");
+A("d_drink","عصائر ومشروبات باردة وساخنة مع خدمة التقديم.","Jus et boissons froides et chaudes avec service.","Juices and hot or cold drinks with service.");
+var fav={};try{fav=JSON.parse(localStorage.getItem("fr_fav")||"{}")}catch(x){}
+function toggleFav(id){if(fav[id])delete fav[id];else fav[id]=1;try{localStorage.setItem("fr_fav",JSON.stringify(fav))}catch(x){}draw()}
+function hide(){document.getElementById("md").hidden=true}
+function heart(d){var h=document.createElement("button");h.className="hr";h.textContent=fav[d[0]]?"❤️":"🤍";h.setAttribute("aria-label",t("fav"));h.onclick=function(e){e.stopPropagation();toggleFav(d[0])};return h}
+function show(d){var o=$("md"),b=$("mbx"),g=IC[d[1]];addRec(d[0]);
+b.innerHTML='<div class="gal" id="gal"></div><h2>'+d[2]+'</h2><div class="meta">'+d[3]+' · <span class="star">★ '+rate(d)+'</span> ('+rcount(d)+' '+t("rv")+')</div><p>'+t("d_"+d[1])+'</p><div class="price">'+money(d[4])+(d[5]?" "+t("pp"):"")+'</div><div class="cm" id="cm"></div><div class="meta">'+t("demo")+'</div>';
+cmDraw(d);galDraw(d);var a=document.createElement("div");a.className="acts";
+var b1=document.createElement("button");b1.className="ab p";b1.textContent=cart[d[0]]?"✓ "+t("in"):t("add");b1.onclick=function(){if(cart[d[0]])delete cart[d[0]];else cart[d[0]]=1;draw();show(d)};
+var b2=document.createElement("button");b2.className="ab";b2.textContent=(fav[d[0]]?"❤️ ":"🤍 ")+t("fav");b2.onclick=function(){toggleFav(d[0]);show(d)};
+var m=document.createElement("a");m.className="ab";m.textContent=t("map");m.target="_blank";m.rel="noopener";m.href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(d[2]+" "+d[3]+" أم البواقي");
+var c=document.createElement("button");c.className="ab";c.textContent=t("close");c.onclick=hide;
+a.appendChild(b1);a.appendChild(b2);a.appendChild(m);a.appendChild(c);b.appendChild(a);o.hidden=false;c.focus()}
+A("cm","التعليقات","Commentaires","Comments");
+A("cme","كن أول من يعلّق.","Soyez le premier à commenter.","Be the first to comment.");
+A("cmp","اكتب تعليقك...","Écrivez votre commentaire...","Write your comment...");
+A("post","نشر","Publier","Post");
+A("cml","تعليقك يظهر على جهازك فقط.","Votre commentaire reste sur cet appareil.","Your comment stays on this device.");
+var DBon=false,DBc=null,DBp=null,PH={},AS=null,GR=null,CM={},LC={},CMR=null;
+if(window.claude&&claude.use)claude.use("assets").then(function(a){AS=a}).catch(function(){});
+try{LC=JSON.parse(localStorage.getItem("fr_cm")||"{}")}catch(e){}
+if(window.claude&&claude.use)claude.use("db").then(function(db){if(!db)return;DBc=db.collection("comments");DBon=true;DBp=db.collection("photos");DBp.orderBy("t","asc").limit(500).onSnapshot(function(s){PH={};s.docs.forEach(function(x){var v=x.data()||{},u=v.u;if(typeof u=="string"&&(u.indexOf("/_blob/")==0||u.indexOf("https://")==0))(PH[v.o]=PH[v.o]||[]).push(u)});if(GR)GR();if(view!="home")draw()},function(){});DBc.orderBy("t","desc").limit(300).onSnapshot(function(s){CM={};s.docs.forEach(function(x){var v=x.data()||{};(CM[v.o]=CM[v.o]||[]).push(v)});if(CMR)CMR()},function(){DBon=false})}).catch(function(){});
+function cmList(id){return (DBon?(CM[id]||[]):[]).concat(LC[id]||[]).sort(function(a,b){return(b.t||0)-(a.t||0)})}
+function cmDraw(d){var bx=document.getElementById("cm");bx.innerHTML="";
+var h=document.createElement("h3"),ls=document.createElement("div");ls.className="rv";bx.appendChild(h);bx.appendChild(ls);
+CMR=function(){var l=cmList(d[0]);h.textContent=t("cm")+" ("+l.length+")";ls.innerHTML="";
+l.slice(0,20).forEach(function(c){var e=document.createElement("div"),s=document.createElement("b"),p=document.createElement("div");s.textContent=String(c.n||"").slice(0,20)+" "+"★".repeat(Math.max(1,Math.min(5,+c.r||5)));p.textContent=String(c.x||"").slice(0,300);e.appendChild(s);e.appendChild(p);ls.appendChild(e)});
+if(!l.length)ls.textContent=t("cme")};CMR();
+var f=document.createElement("div");f.className="cf";
+var sl=document.createElement("select");sl.setAttribute("aria-label","★");for(var i=5;i>0;i--){var o=document.createElement("option");o.value=i;o.textContent="★".repeat(i);sl.appendChild(o)}
+var ta=document.createElement("textarea");ta.placeholder=t("cmp");ta.maxLength=300;ta.rows=2;
+var pb=document.createElement("button");pb.className="ab p";pb.textContent=t("post");
+pb.onclick=function(){var x=ta.value.trim();if(!x)return;var c={o:d[0],n:(NM||String(email).split("@")[0]).slice(0,20),r:+sl.value,x:x,t:Date.now()};
+function loc(){(LC[d[0]]=LC[d[0]]||[]).push(c);try{localStorage.setItem("fr_cm",JSON.stringify(LC))}catch(e){}ta.value="";pb.disabled=false;CMR()}
+pb.disabled=true;if(DBon)DBc.add(c).then(function(){ta.value="";pb.disabled=false}).catch(loc);else loc()};
+f.appendChild(sl);f.appendChild(ta);f.appendChild(pb);bx.appendChild(f);
+if(!DBon){var nt=document.createElement("div");nt.className="meta";nt.textContent=t("cml");bx.appendChild(nt)}}
+A("c_hall","قاعات الأعراس","Salles des fêtes","Wedding halls");
+A("c_venue","فنادق ومطاعم","Hôtels et restaurants","Hotels & restaurants");
+A("d_hall","قاعة أعراس ضخمة تتسع لمئات المدعوين مع مسرح وموقف سيارات.","Très grande salle des fêtes pour des centaines d'invités, avec scène et parking.","Very large wedding hall for hundreds of guests, with stage and parking.");
+A("d_venue","مكان هادئ لحفل التخرج في فندق أو مطعم مع خدمة طعام.","Lieu pour la remise de diplômes, dans un hôtel ou restaurant avec service.","Graduation venue in a hotel or restaurant, with food service.");
+A("t_sd","الحلويات والمرطبات","Pâtisseries et boissons","Sweets & drinks");
+A("e_all","مناسبة","Événement","Event");
+A("c_venue","قاعات حفلات التخرج","Salles de remise de diplômes","Graduation halls");
+A("d_venue","قاعة مخصصة لحفلات التخرج: قاعة صغيرة أو فندق أو مطعم مع خدمة طعام.","Salle pour la remise de diplômes : petite salle, hôtel ou restaurant, avec service.","Hall for graduation parties: a small hall, hotel or restaurant, with food service.");
+A("wil","كل البلديات","Toutes les communes","All towns");
+A("reg","ولاية أم البواقي","Wilaya d'Oum El Bouaghi","Oum El Bouaghi Province");
+A("back","رجوع","Retour","Back");
+A("gd","منصة تنظيم المناسبات في ولاية أم البواقي. أدخل بريدك للدخول.","Organisation d'événements à Oum El Bouaghi. Entrez votre e-mail.","Event planning in Oum El Bouaghi. Enter your email.");
+A("pw","كلمة السر","Mot de passe","Password");
+A("pwbad","كلمة السر 6 أحرف على الأقل","6 caractères minimum","At least 6 characters");
+A("pt","شركاؤنا","Nos partenaires","Our partners");
+A("ptj","انضم كشريك","Rejoignez-nous","Join us");
+A("ptd","هل تقدم خدمة للمناسبات؟ أرسل بياناتك وسنتواصل معك لإضافة عروضك.","Vous proposez un service ? Envoyez vos infos, nous vous contacterons.","Offer an event service? Send your details and we will contact you.");
+A("ptn","اسم الخدمة أو المحل","Nom du service ou commerce","Service or shop name");
+A("ptpr","السعر التقريبي (د.ج)","Prix approximatif (DA)","Approximate price (DZD)");
+A("ptp","رقم الهاتف","Téléphone","Phone number");
+A("pts","أرسل طلب الانضمام عبر واتساب","Envoyer par WhatsApp","Send via WhatsApp");
+A("ptm","طلب انضمام كشريك","Demande de partenariat","Partner request");
+function partner(){var b=$("mbx");b.innerHTML="";
+var h=document.createElement("h2"),p=document.createElement("p");h.textContent="🤝 "+t("pt");p.className="meta";p.textContent=t("ptd");b.appendChild(h);b.appendChild(p);
+function inp(ph,ty){var i=document.createElement("input");i.placeholder=ph;i.type=ty||"text";i.className="q";i.style.cssText="width:100%;margin-bottom:8px";b.appendChild(i);return i}
+function sel(list,lab){var s=document.createElement("select");s.style.cssText="width:100%;margin-bottom:8px";list.forEach(function(k){var o=document.createElement("option");o.value=k;o.textContent=lab(k);s.appendChild(o)});b.appendChild(s);return s}
+var n=inp(t("ptn")),c=sel(CO,function(k){return t("c_"+k)}),w=sel(W,function(k){return k}),pr=inp(t("ptpr"),"number"),ph=inp(t("ptp"),"tel");
+var pl=document.createElement("div");pl.className="meta";pl.textContent=t("pm");b.appendChild(pl);
+var pm=sel(["pm1","pm2","pm3"],function(k){return t(k)});
+var ct=document.createElement("div");ct.className="ct";var ch=document.createElement("b");ch.textContent=t("ctt");ct.appendChild(ch);
+["c1","c2","c3","c4","c5","c6"].forEach(function(k){var q=document.createElement("p");q.textContent=t(k);ct.appendChild(q)});b.appendChild(ct);
+var lb=document.createElement("label");lb.className="ck";var cb=document.createElement("input");cb.type="checkbox";lb.appendChild(cb);lb.appendChild(document.createTextNode(" "+t("agree")));b.appendChild(lb);
+var go=document.createElement("a");go.className="ab p";go.style.display="block";go.target="_blank";go.rel="noopener";go.textContent=t("pts");
+function up(){var ok=n.value.trim()&&ph.value.trim()&&cb.checked;go.style.opacity=ok?1:.45;go.style.pointerEvents=ok?"auto":"none";
+go.href=ok?"https://wa.me/213000000000?text="+encodeURIComponent(t("ptm")+"\n"+n.value.trim()+"\n"+t("c_"+c.value)+" - "+w.value+"\n"+(pr.value?pr.value+" "+t("da")+"\n":"")+ph.value.trim()+"\n"+t("pm")+": "+t(pm.value)+"\n"+t("agree")):"#"}
+[n,c,w,pr,ph,pm,cb].forEach(function(e){e.oninput=up;e.onchange=up});up();
+var x=document.createElement("button");x.className="ab";x.style.cssText="width:100%;margin-top:8px";x.textContent=t("close");x.onclick=hide;
+b.appendChild(go);b.appendChild(x);$("md").hidden=false;n.focus()}
+A("c_dj","منسّق الموسيقى","DJ et animation","DJ & music");
+A("d_dj","منسّق موسيقى بمعدات صوت وإضاءة، يدير أجواء الحفل ويقدّم الأغاني المناسبة.","DJ avec sonorisation et lumières, anime la soirée avec la bonne musique.","DJ with sound and lighting, sets the mood with the right music.");
+A("addp","إضافة صور","Ajouter des photos","Add photos");
+A("pherr","تعذّر الرفع","Échec","Upload failed");
+A("demo","الصور رسوم توضيحية مؤقتة إلى أن يضيف الشريك صوره الحقيقية.","Images temporaires jusqu'à l'ajout des vraies photos.","Temporary illustrations until real photos are added.");
+function mkCover(d,i){var h=((d[0]*47)+(i||0)*40)%360,e=document.createElement("div");e.className="cv";e.style.background="linear-gradient(150deg,hsl("+h+",50%,34%),hsl("+((h+40)%360)+",60%,56%))";
+var p=(PH[d[0]]||[])[i||0];if(p){var im=document.createElement("img");im.alt="";im.loading="lazy";im.src=p;e.appendChild(im)}else e.textContent=IC[d[1]];return e}
+function galDraw(d){var g=document.getElementById("gal");
+GR=function(){g.innerHTML="";for(var i=0;i<3;i++)g.appendChild(mkCover(d,i))};GR();
+var old=document.getElementById("upl");if(old)old.remove();
+if(AS&&DBp){var u=document.createElement("div");u.id="upl";var l=document.createElement("label");l.className="ab";l.style.cssText="display:inline-block;margin-top:8px;cursor:pointer";l.textContent="📷 "+t("addp");
+var fi=document.createElement("input");fi.type="file";fi.accept="image/*";fi.multiple=true;fi.hidden=true;
+fi.onchange=function(){var fs=Array.prototype.slice.call(fi.files).slice(0,6);l.textContent="...";
+Promise.all(fs.map(function(f){return AS.upload(f).then(function(r){return DBp.add({o:d[0],u:r.url,t:Date.now()})})})).then(function(){l.textContent="📷 "+t("addp");l.appendChild(fi)}).catch(function(){l.textContent="⚠ "+t("pherr");l.appendChild(fi)})};
+l.appendChild(fi);u.appendChild(l);g.parentNode.insertBefore(u,g.nextSibling)}}
+A("pm","طريقة دفع العمولة","Mode de paiement de la commission","Commission payment method");
+A("pm1","نقداً عند التسوية","Espèces lors du règlement","Cash at settlement");
+A("pm2","بريدي موب / CCP","Baridi Mob / CCP","Baridi Mob / CCP");
+A("pm3","تحويل بنكي","Virement bancaire","Bank transfer");
+A("ctt","عقد الشراكة","Contrat de partenariat","Partnership contract");
+A("c1","1. يدفع الشريك للمنصة 10% من قيمة كل حجز يتم عن طريقها.","1. Le partenaire verse à la plateforme 10 % de chaque réservation faite via elle.","1. The partner pays the platform 10% of every booking made through it.");
+A("c2","2. تُحسب النسبة على المبلغ الإجمالي المتفق عليه بين الشريك والزبون.","2. Le pourcentage s'applique au montant total convenu avec le client.","2. The percentage applies to the total amount agreed with the customer.");
+A("c3","3. تُسدّد العمولة خلال 7 أيام من تاريخ المناسبة بالطريقة التي اخترتها.","3. La commission est réglée dans les 7 jours suivant l'événement, selon le mode choisi.","3. The commission is paid within 7 days after the event, by the chosen method.");
+A("c4","4. يلتزم الشريك بالخدمة والسعر المعروضين، ولا يتجاوز المنصة بالاتفاق مع زبون جاءه منها.","4. Le partenaire respecte le service et le prix affichés et ne contourne pas la plateforme avec un client venu d'elle.","4. The partner honors the listed service and price and does not bypass the platform with a customer who came from it.");
+A("c5","5. يحق للمنصة إيقاف عروض الشريك عند الإخلال بهذه البنود.","5. La plateforme peut suspendre les offres en cas de manquement.","5. The platform may suspend the partner's listings if these terms are breached.");
+A("c6","هذا نموذج مبدئي يُراجَع مع مختص قانوني قبل التوقيع.","Modèle provisoire à faire vérifier par un juriste avant signature.","Draft model, to be reviewed by a legal professional before signing.");
+A("agree","أوافق على عقد الشراكة (10% من كل حجز)","J'accepte le contrat (10 % par réservation)","I accept the contract (10% per booking)");
+A("nm","الاسم الكامل","Nom complet","Full name");
+A("pw2","أعد كتابة كلمة السر","Confirmez le mot de passe","Confirm password");
+A("hup","إنشاء حساب جديد","Créer un compte","Create an account");
+A("btnup","تسجيل","S'inscrire","Sign up");
+A("swup","ليس لديك حساب؟ أنشئ حساباً","Pas de compte ? Inscrivez-vous","No account? Sign up");
+A("swin","لديك حساب؟ سجّل الدخول","Déjà un compte ? Connexion","Have an account? Sign in");
+A("nmbad","أدخل اسمك","Entrez votre nom","Enter your name");
+A("pwmis","كلمتا السر غير متطابقتين","Les mots de passe diffèrent","Passwords don't match");
+var NM="";try{NM=localStorage.getItem("fr_name")||""}catch(e){}
+A("rec","آخر الزيارات","Dernières visites","Recent visits");
+A("recn","لم تزر أي شريك بعد. افتح أي عرض ليظهر هنا.","Aucune visite. Ouvrez une offre pour la voir ici.","No visits yet. Open an offer to see it here.");
+A("lastv","آخر زيارة","Dernière visite","Last visit");
+var RC=[];try{RC=JSON.parse(localStorage.getItem("fr_rec")||"[]")}catch(e){}
+if(!Array.isArray(RC))RC=[];RC=RC.filter(function(r){return Array.isArray(r)&&typeof r[0]=="number"&&typeof r[1]=="number"});
+function addRec(id){RC=RC.filter(function(r){return r[0]!=id});RC.unshift([id,Date.now()]);RC=RC.slice(0,15);try{localStorage.setItem("fr_rec",JSON.stringify(RC))}catch(e){}}
+A("fgt","نسيت كلمة السر؟","Mot de passe oublié ?","Forgot password?");
+A("fgd","أدخل بريدك وسنساعدك على استعادة حسابك عبر واتساب.","Entrez votre e-mail, nous vous aiderons via WhatsApp.","Enter your email and we will help you via WhatsApp.");
+A("fgs","إرسال طلب الاستعادة","Envoyer la demande","Send recovery request");
+A("fgm","طلب استعادة كلمة السر للبريد","Demande de récupération du mot de passe pour","Password recovery request for");
+A("hl","المساعدة","Aide","Help");
+A("hc","تواصل معنا عبر واتساب","Nous contacter sur WhatsApp","Contact us on WhatsApp");
+A("hq1","كيف أحجز مناسبتي؟","Comment réserver ?","How do I book?");
+A("ha1","اختر نوع المناسبة من الصفحة الرئيسية، أضف العروض إلى السلة، ثم اضغط «أرسل الطلب عبر واتساب».","Choisissez un événement, ajoutez des offres au panier, puis envoyez par WhatsApp.","Pick an event, add offers to the cart, then send via WhatsApp.");
+A("hq2","كيف أجد خدمة معينة؟","Comment trouver un service ?","How do I find a service?");
+A("ha2","استعمل خانة البحث، أو اختر البلدية، أو افتح القائمة ☰ واختر الفئة.","Utilisez la recherche, la commune ou le menu ☰.","Use search, pick a town, or open the ☰ menu.");
+A("hq3","كيف أحفظ عرضاً لوقت لاحق؟","Comment garder une offre ?","How do I save an offer?");
+A("ha3","اضغط على القلب في البطاقة، وستجده في «المفضلة» من القائمة.","Appuyez sur le cœur, puis ouvrez Favoris dans le menu.","Tap the heart, then open Favorites in the menu.");
+A("hq4","كيف أنضم كشريك؟","Comment devenir partenaire ?","How do I join as a partner?");
+A("ha4","اضغط «شركاؤنا» في الصفحة الرئيسية، املأ النموذج ووافق على عقد الشراكة.","Appuyez sur Nos partenaires, remplissez le formulaire et acceptez le contrat.","Tap Our partners, fill the form and accept the contract.");
+A("hq5","كيف أدفع؟","Comment payer ?","How do I pay?");
+A("ha5","تتفق مع الشريك على عربون ثم تدفع الباقي يوم المناسبة. لا نتلقى أموالك عبر الموقع حالياً.","Vous convenez d'un acompte avec le partenaire, le reste le jour J. Aucun paiement en ligne pour l'instant.","You agree a deposit with the partner and pay the rest on the day. No online payment yet.");
+function forgot(){var b=$("mbx");b.innerHTML="";var h=document.createElement("h2"),p=document.createElement("p");h.textContent=t("fgt");p.className="meta";p.textContent=t("fgd");b.appendChild(h);b.appendChild(p);
+var i=document.createElement("input");i.type="email";i.dir="ltr";i.className="q";i.style.cssText="width:100%;margin-bottom:8px";i.placeholder=t("ph");i.value=$("em").value.trim();b.appendChild(i);
+var go=document.createElement("a");go.className="ab p";go.style.display="block";go.target="_blank";go.rel="noopener";go.textContent=t("fgs");
+function up(){var ok=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(i.value.trim());go.style.opacity=ok?1:.45;go.style.pointerEvents=ok?"auto":"none";go.href=ok?"https://wa.me/213000000000?text="+encodeURIComponent(t("fgm")+": "+i.value.trim()):"#"}
+i.oninput=up;up();var x=document.createElement("button");x.className="ab";x.style.cssText="width:100%;margin-top:8px";x.textContent=t("close");x.onclick=hide;
+b.appendChild(go);b.appendChild(x);$("md").hidden=false;i.focus()}
+function helpM(){var b=$("mbx");b.innerHTML="";var h=document.createElement("h2");h.textContent="❓ "+t("hl");b.appendChild(h);
+for(var n=1;n<=5;n++){var d=document.createElement("details"),s=document.createElement("summary"),p=document.createElement("p");d.className="fq";s.textContent=t("hq"+n);p.textContent=t("ha"+n);d.appendChild(s);d.appendChild(p);b.appendChild(d)}
+var a=document.createElement("a");a.className="ab p";a.style.cssText="display:block;margin-top:12px";a.target="_blank";a.rel="noopener";a.textContent=t("hc");a.href="https://wa.me/213000000000?text="+encodeURIComponent(t("hc"));
+var x=document.createElement("button");x.className="ab";x.style.cssText="width:100%;margin-top:8px";x.textContent=t("close");x.onclick=hide;b.appendChild(a);b.appendChild(x);$("md").hidden=false}
+var TS={
+wedding:'<svg class="ti" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#f4d58d" stroke-width="3.5"><circle cx="40" cy="48" r="17"/><circle cx="60" cy="48" r="17"/></g><path d="M50 12l2.5 6 6 2.5-6 2.5-2.5 6-2.5-6-6-2.5 6-2.5z" fill="#fff"/><circle cx="20" cy="22" r="1.8" fill="#fff"/><circle cx="82" cy="30" r="1.4" fill="#fff"/><circle cx="14" cy="62" r="1.2" fill="#fff"/></svg>',
+birthday:'<svg class="ti" viewBox="0 0 100 100" aria-hidden="true"><rect x="26" y="52" width="48" height="20" rx="3" fill="#fff3d6"/><rect x="26" y="52" width="48" height="7" fill="#ff8fa3"/><rect x="34" y="40" width="32" height="12" rx="3" fill="#ffe3e3"/><rect x="34" y="40" width="32" height="5" fill="#ff8fa3"/><path d="M42 40v-9M50 40v-9M58 40v-9" stroke="#fff" stroke-width="2.5"/><g fill="#ffe08a"><ellipse cx="42" cy="27" rx="2" ry="3.5"/><ellipse cx="50" cy="27" rx="2" ry="3.5"/><ellipse cx="58" cy="27" rx="2" ry="3.5"/></g><circle cx="16" cy="26" r="2" fill="#fff"/><circle cx="84" cy="36" r="2.4" fill="#fff"/><circle cx="80" cy="14" r="1.6" fill="#ffe08a"/></svg>',
+grad:'<svg class="ti" viewBox="0 0 100 100" aria-hidden="true"><path d="M32 48v13c0 6 36 6 36 0V48l-18 8z" fill="#dbe6f7"/><polygon points="50,24 84,39 50,54 16,39" fill="#fff"/><path d="M80 41v19" stroke="#f4d58d" stroke-width="2.5"/><circle cx="80" cy="62" r="3" fill="#f4d58d"/><path d="M20 14l1.8 4 4 1.8-4 1.8-1.8 4-1.8-4-4-1.8 4-1.8z" fill="#fff"/></svg>',
+suit:'<svg class="ti" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 28L34 24 24 38l8 9v26h36V47l8-9-10-14z" fill="#0f1a24"/><path d="M50 28L41 50l9 22 9-22z" fill="#fff"/><path d="M44 38l6 5-6 5zM56 38l-6 5 6 5z" fill="#c1121f"/><circle cx="50" cy="43" r="2" fill="#8d0a14"/></svg>'};
+TS.chef='<svg class="ti" viewBox="0 0 100 100" aria-hidden="true"><path d="M34 40c-9-1-12-15-4-19 1-8 12-11 18-5 6-6 17-3 18 5 8 4 5 18-4 19z" fill="#fff"/><rect x="34" y="40" width="32" height="20" rx="2" fill="#fff"/><path d="M42 47v9M50 47v9M58 47v9" stroke="#e0b9a0" stroke-width="2"/><circle cx="20" cy="28" r="1.8" fill="#fff"/><circle cx="82" cy="20" r="1.5" fill="#fff"/></svg>';
+TS.photo='<svg class="ti" viewBox="0 0 100 100" aria-hidden="true"><rect x="22" y="36" width="56" height="36" rx="6" fill="#fff"/><rect x="36" y="28" width="18" height="10" rx="3" fill="#fff"/><circle cx="50" cy="54" r="13" fill="#2b2d42"/><circle cx="50" cy="54" r="8" fill="#8d6a9f"/><circle cx="70" cy="44" r="2.5" fill="#ff8fa3"/></svg>';
+TS.sd='<svg class="ti" viewBox="0 0 100 100" aria-hidden="true"><path d="M26 54h40l-6 20H32z" fill="#ffd9a8"/><path d="M24 54c0-14 10-20 22-20s22 6 22 20z" fill="#fff"/><circle cx="46" cy="28" r="4.5" fill="#d7263d"/><path d="M74 42h14l-2 24H76z" fill="#fff" opacity=".92"/><path d="M76 50h10v8H76z" fill="#ffb347"/></svg>';
+TS.dj='<svg class="ti" viewBox="0 0 100 100" aria-hidden="true"><path d="M24 62V52a26 26 0 0 1 52 0v10" fill="none" stroke="#fff" stroke-width="6"/><rect x="18" y="58" width="14" height="22" rx="6" fill="#fff"/><rect x="68" y="58" width="14" height="22" rx="6" fill="#fff"/><path d="M52 32v20" stroke="#ffd166" stroke-width="3"/><circle cx="48" cy="53" r="4.5" fill="#ffd166"/><path d="M52 32l8 3" stroke="#ffd166" stroke-width="3"/><circle cx="16" cy="24" r="1.8" fill="#fff"/><circle cx="84" cy="22" r="1.5" fill="#fff"/></svg>';
+var IC={dj:"🎧",venue:"🏨",hall:"🏛️",chef:"👨‍🍳",photo:"📸",dress:"👰",suit:"🤵",cap:"🎓",sweet:"🍰",drink:"🥤"};
+var CO=["hall","venue","chef","photo","dj","dress","suit","cap","sweet","drink"];
+var EC={wedding:["hall","dress","suit","chef","sweet","drink","photo","dj"],grad:["venue","cap","suit","sweet","drink","photo","dj"],all:["hall","venue","chef","photo","dj","dress","suit","cap","sweet","drink"]};
+var W=["أم البواقي","عين البيضاء","عين مليلة","عين فكرون","سيقوس","سوق نعمان","عين كرشة"];
+var D=[
+[1,"hall","قاعة الياسمين","الجزائر العاصمة",120000,0],[2,"hall","قاعة النخيل","وهران",90000,0],[3,"hall","قاعة الأمل","قسنطينة",80000,0],[4,"hall","قاعة الواحة","سطيف",70000,0],
+[5,"dress","دار العروس","الجزائر العاصمة",25000,0],[6,"dress","أناقة وهران","وهران",20000,0],
+[7,"suit","بذلات الأمير","الجزائر العاصمة",9000,0],[8,"suit","بذلة العريس","قسنطينة",8000,0],
+[9,"cap","تخرجي","سطيف",1500,0],[10,"cap","تاج الخريج","عنابة",1200,0],
+[11,"chef","الشيف كريم","وهران",450,1],[12,"chef","مطبخ الدار","الجزائر العاصمة",500,1],
+[13,"sweet","حلويات السلطانة","قسنطينة",180,1],[14,"sweet","كعكة وأكثر","الجزائر العاصمة",15000,0],
+[15,"drink","مرطبات الصيف","وهران",80,1],[16,"drink","ركن المشروبات","سطيف",70,1],
+[17,"photo","عدسة الفرح","الجزائر العاصمة",40000,0],[18,"photo","لقطة","عنابة",25000,0],
+[19,"venue","فندق الزهراء","الجزائر العاصمة",90000,0],[20,"venue","مطعم الربيع","وهران",1500,1],[21,"venue","فندق النجمة","قسنطينة",70000,0],[22,"venue","مطعم الشرفة","سطيف",1300,1],[23,"venue","فندق الساحل","عنابة",80000,0],[24,"venue","قاعة المتخرجين","الجزائر العاصمة",35000,0],[25,"venue","قاعة النجاح","سطيف",30000,0],[26,"dj","منسّق الليالي","أم البواقي",25000,0],[27,"dj","نغمة وإيقاع","عين البيضاء",30000,0],[28,"dj","صدى الفرح","عين مليلة",20000,0],[29,"dj","منسّق النجوم","عين فكرون",28000,0],
+[30,"hall","قاعة الفردوس","سوق نعمان",85000,0],[31,"hall","قاعة الأفراح الكبرى","عين كرشة",75000,0],[32,"hall","قاعة الزنبق","أم البواقي",100000,0],[33,"hall","قاعة السلام","عين مليلة",95000,0],[64,"hall","قاعة سيقوس الكبرى","سيقوس",80000,0],
+[34,"venue","مطعم الواحة","عين كرشة",1400,1],[35,"venue","قاعة التفوق","عين مليلة",32000,0],[36,"venue","فندق الصفصاف","عين البيضاء",75000,0],
+[37,"chef","الشيف عمر","سوق نعمان",420,1],[38,"chef","مطبخ الأصالة","عين كرشة",400,1],[39,"chef","وليمة","عين مليلة",480,1],[40,"chef","طباخ الفرح","عين فكرون",430,1],[65,"chef","مذاق الجنوب","سيقوس",410,1],
+[41,"photo","فلاش","سوق نعمان",30000,0],[42,"photo","ذكرى","عين كرشة",28000,0],[43,"photo","عدسة الأوراس","عين البيضاء",35000,0],[44,"photo","لحظة","أم البواقي",32000,0],[66,"photo","كادر","سيقوس",27000,0],
+[45,"dress","قصر العروس","عين مليلة",22000,0],[46,"dress","ليالي الزفاف","سوق نعمان",18000,0],[47,"dress","أناقة كرشة","عين كرشة",17000,0],
+[48,"suit","بذلات الفارس","عين البيضاء",8500,0],[49,"suit","أنيق","سوق نعمان",7500,0],[50,"suit","بذلة المناسبات","عين كرشة",7000,0],
+[51,"cap","تخرج الأمل","أم البواقي",1300,0],[52,"cap","قبعة العلم","عين مليلة",1400,0],[53,"cap","فخر الخريج","عين البيضاء",1200,0],
+[54,"sweet","حلويات الأوراس","أم البواقي",170,1],[55,"sweet","كعك الأفراح","عين كرشة",16000,0],[56,"sweet","حلويات الهناء","سوق نعمان",160,1],[57,"sweet","قصر الحلوى","عين مليلة",190,1],
+[58,"drink","مشروبات الواحة","عين كرشة",65,1],[59,"drink","عصير وانتعاش","سوق نعمان",70,1],[60,"drink","مرطبات النسيم","أم البواقي",75,1],
+[61,"dj","إيقاع","سوق نعمان",22000,0],[62,"dj","منسق الأفراح","عين كرشة",24000,0],[63,"dj","ليالي الأنس","سيقوس",21000,0]];
+var MP={"الجزائر العاصمة":"أم البواقي","وهران":"عين البيضاء","قسنطينة":"عين مليلة","سطيف":"عين فكرون","عنابة":"سيقوس"};
+D.forEach(function(d){d[3]=MP[d[3]]||d[3]});
+var hist=[],last=null,skip=false,grp="all";
+var lang="ar",ev="wedding",cat="all",view="home",wil="all",cart={},email="";
+var $=function(i){return document.getElementById(i)};
+function t(k){return L[lang][k]||L.ar[k]}
+function money(n){return n.toLocaleString(lang=="ar"?"ar-DZ":lang=="fr"?"fr-FR":"en-US")+" "+t("da")}
+function price(d){return d[5]?d[4]*(+$("guests").value||0):d[4]}
+function rate(d){return (4+(d[0]*37%10)/10).toFixed(1)}
+function rcount(d){return 12+d[0]*13%80}
+function openM(o){$("dr").classList.toggle("open",o);$("bd").hidden=!o;$("mb").setAttribute("aria-expanded",o)}
+function mi(p,txt,on,fn){var b=document.createElement("button");b.className="mi"+(on?" on":"");b.textContent=txt;b.onclick=fn;p.appendChild(b)}
+function setLang(l){lang=l;try{localStorage.setItem("fr_lang",l)}catch(x){}document.documentElement.lang=l;document.documentElement.dir=l=="ar"?"rtl":"ltr";draw()}
+function draw(){
+document.querySelectorAll("[data-i]").forEach(function(e){e.textContent=t(e.dataset.i)});
+document.querySelectorAll("[data-p]").forEach(function(e){e.placeholder=t(e.dataset.p)});
+document.title=t("brand");$("hp").setAttribute("aria-label",t("hl"));
+$("home").hidden=view!="home";$("bar").hidden=$("lay").hidden=view=="home";
+var tl=$("tiles");tl.innerHTML="";
+[["wedding","💍","e_wedding"],["grad","🎓","e_grad"],["suit","🤵","t_suit"],["chef","","c_chef"],["photo","","c_photo"],["dj","","c_dj"],["sd","","t_sd"]].forEach(function(x){var b=document.createElement("button");b.className="tile t-"+x[0];b.innerHTML=TS[x[0]]+'<div class="tl">'+t(x[2])+'</div>';b.onclick=function(){view="offers";var k=x[0],w=k=="wedding"||k=="grad";ev=w?k:"all";cat=w?"all":k;grp=k;draw()};tl.appendChild(b)});
+var pj=document.createElement("button");pj.className="pj";pj.textContent="🤝 "+t("pt")+" · "+t("ptj");pj.onclick=partner;tl.appendChild(pj);
+if(cat!="sd"&&EC[ev].indexOf(cat)<0)cat="all";
+var key=[view,ev,cat,grp].join("|");if(key!=last){if(last&&!skip){hist.push(last);if(hist.length>30)hist.shift()}last=key}skip=false;$("bk").hidden=!hist.length;
+var e=$("ev");e.innerHTML="";
+["wedding","grad"].forEach(function(k){var b=document.createElement("button");b.textContent=t("e_"+k);b.className=ev==k?"on":"";b.onclick=function(){ev=k;grp=k;cat="all";draw()};e.appendChild(b)});
+var cs=$("cats");cs.innerHTML="";
+var one=CO.indexOf(grp)>-1,ks=grp=="sd"?["sd","sweet","drink"]:one?[]:["all"].concat(CO.filter(function(k){return EC[ev].indexOf(k)>-1}));
+if(!one&&grp!="sd"&&EC[ev].indexOf("sweet")>-1)ks.splice(ks.indexOf("drink")+1,0,"sd");
+ks.forEach(function(k){var b=document.createElement("button");b.textContent=k=="all"?t("all"):k=="sd"?"🍰 "+t("t_sd"):IC[k]+" "+t("c_"+k);b.className=cat==k?"on":"";b.onclick=function(){cat=k;draw()};cs.appendChild(b)});
+cs.hidden=view!="offers"||!ks.length;$("ev").hidden=one||grp=="sd"||view!="offers";
+var s=$("wil");s.innerHTML='<option value="all">'+t("wil")+'</option>'+W.map(function(w){return"<option>"+w+"</option>"}).join("");s.value=wil;
+var m=$("dr");m.innerHTML="";
+mi(m,"🏠 "+t("home"),view=="home",function(){view="home";openM(false);draw()});
+mi(m,"🎉 "+t("all"),view=="offers"&&cat=="all",function(){view="offers";cat="all";grp="all";openM(false);draw()});
+CO.filter(function(k){return EC[ev].indexOf(k)>-1}).forEach(function(k){mi(m,IC[k]+" "+t("c_"+k),view=="offers"&&cat==k,function(){view="offers";cat=k;grp=k;openM(false);draw()})});
+m.appendChild(document.createElement("hr"));
+mi(m,"⭐ "+t("rat"),view=="rat",function(){view="rat";openM(false);draw()});
+mi(m,"❤️ "+t("fav"),view=="fav",function(){view="fav";openM(false);draw()});
+mi(m,"🕘 "+t("rec"),view=="rec",function(){view="rec";openM(false);draw()});
+mi(m,"🤝 "+t("pt"),false,function(){openM(false);partner()});
+m.appendChild(document.createElement("hr"));
+var lg=document.createElement("div");lg.className="lg";
+[["ar","العربية"],["fr","Français"],["en","English"]].forEach(function(x){var b=document.createElement("button");b.textContent=x[1];b.className=lang==x[0]?"on":"";b.onclick=function(){setLang(x[0])};lg.appendChild(b)});
+var lh=document.createElement("div");lh.className="me";lh.style.direction="inherit";lh.textContent="🌐 "+t("lang");
+m.appendChild(lh);m.appendChild(lg);
+m.appendChild(document.createElement("hr"));
+var me=document.createElement("div");me.className="me";me.textContent=(NM?NM+" · ":"")+email;m.appendChild(me);
+mi(m,t("out"),false,logout);
+var g=$("main");g.innerHTML="";
+var qv=$("q").value.trim().toLowerCase();
+var list=D.filter(function(d){return(wil=="all"||d[3]==wil)&&(!qv||(d[2]+" "+d[3]).toLowerCase().indexOf(qv)>-1)&&(view=="rat"?1:view=="fav"?!!fav[d[0]]:EC[ev].indexOf(d[1])>-1&&(cat=="all"||d[1]==cat||(cat=="sd"&&(d[1]=="sweet"||d[1]=="drink"))))});
+if(view=="rec")list=RC.map(function(r){return D.filter(function(d){return d[0]==r[0]})[0]}).filter(Boolean).filter(function(d){return(wil=="all"||d[3]==wil)&&(!qv||(d[2]+" "+d[3]).toLowerCase().indexOf(qv)>-1)});
+if(view=="rat"){list.sort(function(a,b){return rate(b)-rate(a)});var rl=document.createElement("div");rl.className="rl";
+list.forEach(function(d){var r=document.createElement("div");r.className="rr";r.innerHTML='<span class="em">'+IC[d[1]]+'</span><div><b>'+d[2]+'</b><span class="meta">'+d[3]+' · '+rcount(d)+' '+t("rv")+'</span></div><span class="star">★ '+rate(d)+'</span>';rl.appendChild(r)});g.appendChild(rl)}
+else{var gr=document.createElement("div");gr.className="grid";
+list.forEach(function(d){var on=!!cart[d[0]],c=document.createElement("div");c.className="card";
+c.innerHTML='<h3>'+d[2]+'</h3><div class="meta">'+t("c_"+d[1])+' · '+d[3]+' · <span class="star">★ '+rate(d)+'</span></div><div class="price">'+money(d[4])+(d[5]?" "+t("pp"):"")+'</div>';
+c.insertBefore(mkCover(d,0),c.firstChild);var b=document.createElement("button");b.className=on?"in":"";b.textContent=on?"✓ "+t("in"):t("add");
+b.onclick=function(e){e.stopPropagation();if(cart[d[0]])delete cart[d[0]];else cart[d[0]]=1;draw()};c.appendChild(b);if(view=="rec"){var vt=document.createElement("div");vt.className="meta";var rr=RC.filter(function(r){return r[0]==d[0]})[0];vt.textContent=t("lastv")+": "+new Date(rr[1]).toLocaleString(lang=="ar"?"ar-DZ":lang=="fr"?"fr-FR":"en-US",{dateStyle:"medium",timeStyle:"short"});c.insertBefore(vt,b)}c.appendChild(heart(d));c.style.cursor="pointer";c.onclick=function(){show(d)};gr.appendChild(c)});
+g.appendChild(gr)}
+if(!list.length)g.innerHTML='<p class="empty">'+t(view=="rec"?"recn":"none")+'</p>';
+total()}
+function total(){
+var it=$("items"),s=0,ln=[];it.innerHTML="";
+D.forEach(function(d){if(!cart[d[0]])return;var p=price(d);s+=p;ln.push(d[2]+" ("+d[3]+") - "+money(p));
+var r=document.createElement("div");r.className="row";r.innerHTML="<span>"+d[2]+"</span><b>"+money(p)+"</b>";
+var x=document.createElement("button");x.className="x";x.textContent=t("del");x.onclick=function(){delete cart[d[0]];draw()};r.appendChild(x);it.appendChild(r)});
+if(!ln.length)it.innerHTML='<p class="empty">'+t("empty")+'</p>';
+$("tot").textContent=t("tot")+": "+money(s);
+var go=$("go"),on=ln.length>0;go.setAttribute("aria-disabled",on?"false":"true");
+go.href=on?"https://wa.me/213000000000?text="+encodeURIComponent(t("msg")+" ("+t("e_"+ev)+", "+$("guests").value+"):\n"+ln.join("\n")+"\n"+t("tot")+": "+money(s)):"#"}
+$("wil").onchange=function(){wil=$("wil").value;draw()};
+$("guests").oninput=total;
+$("mb").onclick=function(){openM(true)};
+$("hb").onclick=function(){view="home";openM(false);draw()};
+$("bk").onclick=function(){if(!$("md").hidden){hide();return}var p=hist.pop();if(!p)return;var a=p.split("|");skip=true;view=a[0];ev=a[1];cat=a[2];grp=a[3];draw()};
+$("bd").onclick=function(){openM(false)};
+$("q").oninput=draw;
+$("md").onclick=function(e){if(e.target==this)hide()};
+document.addEventListener("keydown",function(k){if(k.key=="Escape"){openM(false);hide()}});
+var gm="in";
+function gmode(m){gm=m;var up=m=="up";$("nm").hidden=$("pw2").hidden=!up;$("fg").hidden=up;$("err").textContent="";document.querySelector("#lf h2").textContent=t(up?"hup":"hi");document.querySelector("#lf button[type=submit]").textContent=t(up?"btnup":"btn");$("sw").textContent=t(up?"swin":"swup")}
+$("sw").onclick=function(){gmode(gm=="in"?"up":"in")};
+$("fg").onclick=forgot;$("hp").onclick=helpM;
+function enter(e){email=e;hist=[];last=null;view="home";$("gate").hidden=true;$("app").hidden=false;draw()}
+function logout(){try{localStorage.removeItem("fr_email")}catch(x){}gmode("in");openM(false);$("app").hidden=true;$("gate").hidden=false;$("em").value=""}
+$("lf").onsubmit=function(k){k.preventDefault();var e=$("em").value.trim(),nn=gm=="up"?$("nm").value.trim():"";if(gm=="up"&&nn.length<2){$("err").textContent=t("nmbad");return}
+if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e)){$("err").textContent=t("bad");return}
+$("err").textContent="";if($("pw").value.length<6){$("err").textContent=t("pwbad");return}if(gm=="up"&&$("pw").value!=$("pw2").value){$("err").textContent=t("pwmis");return}$("pw").value="";$("pw2").value="";if(nn){NM=nn;try{localStorage.setItem("fr_name",nn)}catch(x){}}try{localStorage.setItem("fr_email",e)}catch(x){}enter(e)};
+try{var sl=localStorage.getItem("fr_lang");if(sl&&L[sl]){lang=sl;document.documentElement.lang=sl;document.documentElement.dir=sl=="ar"?"rtl":"ltr"}}catch(x){}
+draw();
+try{var sv=localStorage.getItem("fr_email");if(sv)enter(sv)}catch(x){}
+</script>
+</body>
+</html>
